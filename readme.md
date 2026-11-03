@@ -8,6 +8,23 @@ The design is based on the open source
 [bitaxeGamma](https://github.com/bitaxeorg/bitaxeGamma) by bitaxeorg. See [NOTICE.md](NOTICE.md) for the upstream revision
 and the full list of changes.
 
+## Heatbit Bitair
+
+Bitair is a quiet HEPA air purifier with a built-in 1.2 TH/s solo Bitcoin miner, made by [Heatbit](https://heatbit.com).
+
+It cleans your air while mining solo in the background. Solo mining at 1.2 TH/s works like a lottery: if Bitair finds a block, you get the full block reward. It is not steady income.
+
+**Get to know Bitair:** https://heatbit.com/products/bitair
+
+## Specs
+- 1.2 TH/s solo Bitcoin miner
+- Triple-layer HEPA filtration
+- Ultra-quiet: 25–44 dB
+- USB-C power: 25 W total at max mode (mining chip 17 W)
+- Wi-Fi, set up via the Heatbit app
+
+
+
 ![Bitair Mainboard, top](doc/Bitair_t.png)
 ![Bitair Mainboard, bottom](doc/Bitair_b.png)
 
